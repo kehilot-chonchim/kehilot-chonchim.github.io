@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>ניהול תוכן – מרכז התוכן והמשאבים למנחי קהילות חונכים</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Secular+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true" focusable="false"><circle cx="17" cy="17" r="17" fill="#3D2B6B"/><circle cx="17.0" cy="6.5" r="2.6" fill="#2FA36B"/><circle cx="24.4" cy="9.6" r="2.6" fill="#EE6A3D"/><circle cx="27.5" cy="17.0" r="2.6" fill="#3B6FCC"/><circle cx="24.4" cy="24.4" r="2.6" fill="#EDAA12"/><circle cx="17.0" cy="27.5" r="2.6" fill="#DC4F7E"/><circle cx="9.6" cy="24.4" r="2.6" fill="#7957C6"/><circle cx="6.5" cy="17.0" r="2.6" fill="#1C9DB0"/><circle cx="9.6" cy="9.6" r="2.6" fill="#13887B"/><circle cx="17" cy="17" r="3.4" fill="#F5B921"/></svg> ניהול תוכן</a>
+    <nav class="nav" style="display:flex"><a href="index.html">חזרה לאתר</a></nav>
+  </div>
+</header>
+
+<main class="wrap" style="padding-top:26px;padding-bottom:40px">
+  <div class="note">
+    <strong>איך זה עובד:</strong> עורכים כאן (מוסיפים, מתקנים, מוחקים), לוחצים <strong>„שמירה – הורדת הקובץ”</strong>,
+    ואז מעלים את הקובץ <code>content.json</code> שהורד ל־GitHub דרך הכפתור <strong>„העלאה ל־GitHub”</strong>.
+    אחרי דקה-שתיים האתר מתעדכן. הטיוטה נשמרת בדפדפן הזה גם אם סוגרים את הדף.
+    <p style="margin:10px 0 0"><strong>קובץ חדש</strong> (מצגת, PDF, וורד, אקסל, תמונה או סרטון, עד 25MB): לוחצים <strong>„העלאת קבצים לאתר”</strong>,
+    גוררים את הקובץ לחלון ולוחצים <strong>Commit changes</strong>. אחר כך מוסיפים כאן <strong>„חומר חדש”</strong>,
+    ובקישור כותבים <code dir="ltr">materials/</code> ואחריו את שם הקובץ בדיוק, למשל <code dir="ltr">materials/trust-activity.pdf</code>.
+    תמונות, סרטונים וקובצי PDF נפתחים לצפייה בתוך האתר. מצגות וקובצי וורד חדשים נפתחים לצפייה אם הם קטנים מ־10MB, וקובצי אקסל אם הם קטנים מ־5MB. גם קישורים ל־Google Drive, לטפסי Google, ל־Canva ול־Padlet נפתחים בתוך האתר. כל קובץ אפשר גם להוריד.</p>
+  </div>
+
+  <div class="toolbar">
+    <button class="btn" id="save" style="--btn:#2E7D5B;--btn-hover:#256B4D">💾 שמירה – הורדת הקובץ</button>
+    <a class="btn" id="upload" style="--btn:#2F5EA8;--btn-hover:#274F8E" target="_blank" rel="noopener">⬆️ העלאה ל־GitHub</a>
+    <a class="btn" id="upload-files" style="--btn:#5B3F9E;--btn-hover:#4C3485" target="_blank" rel="noopener">📎 העלאת קבצים לאתר</a>
+    <label class="btn ghost" style="cursor:pointer">📂 פתיחת קובץ מהמחשב<input type="file" id="import" accept=".json" hidden></label>
+    <button class="btn ghost" id="reset">↺ ביטול הטיוטה וטעינה מהאתר</button>
+  </div>
+
+  <div class="tabs">
+    <button class="chip on" data-tab="items">חומרים</button>
+    <button class="chip" data-tab="cats">תחומים</button>
+    <button class="chip" data-tab="site">פרטי האתר</button>
+  </div>
+
+  <div id="tab-items" class="editor-grid">
+    <div class="card">
+      <button class="btn" id="add-item" style="--btn:#B9461C;--btn-hover:#9E3B17;width:100%;justify-content:center">➕ חומר חדש</button>
+      <input id="filter" placeholder="חיפוש ברשימה…" style="width:100%;margin:12px 0;font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:12px">
+      <div class="list" id="item-list"></div>
+    </div>
+    <div class="card form" id="item-form"></div>
+  </div>
+
+  <div id="tab-cats" class="editor-grid" hidden>
+    <div class="card">
+      <button class="btn" id="add-cat" style="--btn:#B9461C;--btn-hover:#9E3B17;width:100%;justify-content:center">➕ תחום חדש</button>
+      <div class="list" id="cat-list" style="margin-top:12px"></div>
+    </div>
+    <div class="card form" id="cat-form"></div>
+  </div>
+
+  <div id="tab-site" class="card form" hidden></div>
+</main>
+
+<script src="assets/edit.js"></script>
+</body>
+</html>

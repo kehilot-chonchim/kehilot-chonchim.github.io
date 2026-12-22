@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>מרכז התוכן והמשאבים למנחי קהילות חונכים</title>
+  <meta name="description" content="מרחב משותף לחומרים וכלים להנחיית קהילות מקצועיות לומדות של מורים חונכים">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'><circle cx='17' cy='17' r='17' fill='%233D2B6B'/><circle cx='17.0' cy='6.5' r='2.8' fill='%232FA36B'/><circle cx='24.4' cy='9.6' r='2.8' fill='%23EE6A3D'/><circle cx='27.5' cy='17.0' r='2.8' fill='%233B6FCC'/><circle cx='24.4' cy='24.4' r='2.8' fill='%23EDAA12'/><circle cx='17.0' cy='27.5' r='2.8' fill='%23DC4F7E'/><circle cx='9.6' cy='24.4' r='2.8' fill='%237957C6'/><circle cx='6.5' cy='17.0' r='2.8' fill='%231C9DB0'/><circle cx='9.6' cy='9.6' r='2.8' fill='%2313887B'/><circle cx='17' cy='17' r='3.6' fill='%23F5B921'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Secular+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg class="brand-mark" viewBox="0 0 34 34" aria-hidden="true" focusable="false"><circle cx="17" cy="17" r="17" fill="#3D2B6B"/><circle cx="17.0" cy="6.5" r="2.6" fill="#2FA36B"/><circle cx="24.4" cy="9.6" r="2.6" fill="#EE6A3D"/><circle cx="27.5" cy="17.0" r="2.6" fill="#3B6FCC"/><circle cx="24.4" cy="24.4" r="2.6" fill="#EDAA12"/><circle cx="17.0" cy="27.5" r="2.6" fill="#DC4F7E"/><circle cx="9.6" cy="24.4" r="2.6" fill="#7957C6"/><circle cx="6.5" cy="17.0" r="2.6" fill="#1C9DB0"/><circle cx="9.6" cy="9.6" r="2.6" fill="#13887B"/><circle cx="17" cy="17" r="3.4" fill="#F5B921"/></svg> מרכז התוכן והמשאבים למנחי קהילות חונכים</a>
+    <nav class="nav">
+      <a href="#areas">תחומים</a>
+      <a href="#materials">כל החומרים</a>
+      <a href="#about">על המרחב</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="kicker">צוות ההנחיה הארצי, כניסה להוראה</p>
+        <h1 id="site-title">מרכז התוכן והמשאבים<br>למנחי קהילות חונכים</h1>
+        <p class="lead" id="site-subtitle"></p>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <input id="q" type="search" placeholder="חיפוש לפי נושא, שם מפגש או מנחה…" autocomplete="off" aria-label="חיפוש בחומרים">
+        </label>
+        <p class="search-hint" id="search-hint" aria-live="polite" hidden></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>תחומים</h2>
+        <p>בחרו תחום כדי לראות את החומרים שלו</p>
+      </div>
+      <div class="cats" id="cats"></div>
+    </div>
+  </section>
+
+  <section id="materials">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="materials-title">כל החומרים</h2>
+        <p id="materials-count"></p>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div class="items" id="items"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="card">
+        <h3>על המרחב</h3>
+        <p id="site-intro"></p>
+        <p>המרחב משמש את מנחי ומנחות הקהילות המקצועיות הלומדות של מורים חונכים מכל המחוזות. החונכים מלווים את המתמחים בשלבי הכניסה להוראה, ואנחנו מלווים את החונכים.</p>
+      </div>
+      <div class="card">
+        <h3>יש לכם חומר לשתף?</h3>
+        <ol class="steps">
+          <li>שולחים לרכזת המרחב את הקובץ עצמו, או קישור אליו ב־Drive שפתוח לצפייה לכל מי שיש לו את הקישור.</li>
+          <li>מוסיפים את שם החומר ואת התחום שלו.</li>
+          <li>החומר יופיע כאן תוך זמן קצר.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>מרכז התוכן והמשאבים למנחי קהילות חונכים</span>
+    <span id="updated"></span>
+    <a href="edit.html">ניהול תוכן</a>
+  </div>
+</footer>
+
+<dialog id="viewer" class="viewer" aria-labelledby="viewer-title">
+  <div class="viewer-box">
+    <div class="viewer-bar">
+      <h2 id="viewer-title"></h2>
+      <div class="viewer-actions">
+        <a class="btn ghost" id="viewer-open" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>פתיחה בחלון חדש</a>
+        <a class="btn ghost" id="viewer-dl" href="#"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>הורדה</a>
+        <button class="btn" id="viewer-close" type="button"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg>סגירה</button>
+      </div>
+    </div>
+    <div class="viewer-body" id="viewer-body"></div>
+    <p class="viewer-note" id="viewer-note" hidden></p>
+  </div>
+</dialog>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
