@@ -1,0 +1,1196 @@
+{
+  "site": {
+    "title": "מרכז התוכן והמשאבים למנחי קהילות חונכים",
+    "subtitle": "מרחב משותף לחומרים, רעיונות וכלים להנחיית קהילות מקצועיות לומדות של מורים חונכים",
+    "intro": "כאן מרכזים את כל מה שעוזר לנו להנחות: חומרים לפתיחת קהילה, כלים לבניית אמון, פעילויות לסיום ועוד. אפשר לחפש, לסנן לפי תחום ולהוריד בלחיצה.",
+    "updated": "2026-12-22"
+  },
+  "categories": [
+    {
+      "id": "opening",
+      "name": "פתיחת קהילה",
+      "icon": "🌱",
+      "color": "#2FA36B",
+      "description": "מפגש ראשון, היכרות, תיאום ציפיות וחוזה קבוצתי"
+    },
+    {
+      "id": "trust",
+      "name": "בניית אמון בקהילה",
+      "icon": "🤝",
+      "color": "#EE6A3D",
+      "description": "שיח, אמפתיה, משוב הדדי והתמודדות עם התנגדויות"
+    },
+    {
+      "id": "identity",
+      "name": "זהות מקצועית ושייכות",
+      "icon": "🧭",
+      "color": "#3B6FCC",
+      "description": "החונך כמנהיג, שייכות של המתמחה וטיפולוגיה של מורים מתחילים"
+    },
+    {
+      "id": "feedback",
+      "name": "משוב, צפייה והערכה",
+      "icon": "🔍",
+      "color": "#EDAA12",
+      "description": "ממשוב וצפייה לתכנית עבודה, הערכה מצמיחה"
+    },
+    {
+      "id": "resilience",
+      "name": "רגש, חוסן וקשיבות",
+      "icon": "💛",
+      "color": "#DC4F7E",
+      "description": "כלים רגשיים, חוסן ופדגוגיה מעוגנת גוף בתהליך הליווי"
+    },
+    {
+      "id": "innovation",
+      "name": "חדשנות ובינה מלאכותית",
+      "icon": "✨",
+      "color": "#7957C6",
+      "description": "AI בשירות החונך, סימולציות ולמידה דיגיטלית עצמאית"
+    },
+    {
+      "id": "closing",
+      "name": "סגירת קהילה",
+      "icon": "🎓",
+      "color": "#1C9DB0",
+      "description": "סיכום, רפלקציה, פרידה וחגיגה של הדרך"
+    },
+    {
+      "id": "facilitators",
+      "name": "קהילת המנחים שלנו",
+      "icon": "🌀",
+      "color": "#13887B",
+      "description": "המפגשים, הכנס, מטלות הסיום והלמידה המשותפת של צוות המנחים"
+    },
+    {
+      "id": "general",
+      "name": "מידע שוטף",
+      "icon": "📌",
+      "color": "#8A7F72",
+      "description": "טפסים, הודעות וקישורים כלליים"
+    }
+  ],
+  "items": [
+    {
+      "id": "i01",
+      "title": "מצפן בשניים",
+      "subtitle": "המשוב כמחזק קשרי אמון הדדיים",
+      "presenter": "כרמית וקנין",
+      "category": "trust",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/1_fuM7oZ6CW68GGsRwxBj4_1EHyBVo2Yq?usp=drive_link"
+        }
+      ]
+    },
+    {
+      "id": "i02",
+      "title": "גשרים במקום חומות",
+      "subtitle": "אסטרטגיות לטיפול בהתנגדויות",
+      "presenter": "יאיר פידל",
+      "category": "trust",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/1ktrJkFqVpAyo_jenZnziIRYlYB9TJqEI?usp=drive_link"
+        },
+        {
+          "label": "להקלטת המפגש",
+          "kind": "video",
+          "url": "https://drive.google.com/file/d/10WBIXFHYXSmPzD0jLz6rC85xqUWy4E_J/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "i03",
+      "title": "המדע מאחורי האמפתיה",
+      "subtitle": "",
+      "presenter": "ד\"ר ליאת יקיר",
+      "category": "trust",
+      "type": "הרצאה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "file",
+          "url": "https://drive.google.com/file/d/18jHG0TWwjk-jYPBS3l0GRALJF8uRnXgj/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "i04",
+      "title": "מאחורי הפרגוד המילולי",
+      "subtitle": "חשיפת הרבדים הסמויים בשיח משותף",
+      "presenter": "ד\"ר מישל שטיין טיר",
+      "category": "trust",
+      "type": "הרצאה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "להקלטת המפגש",
+          "kind": "video",
+          "url": "https://drive.google.com/file/d/1IHNwrDKzOoZYlK3mlZL5MkCd7YroroME/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "i05",
+      "title": "מגדלור",
+      "subtitle": "להיות חונכים מאירים ומתמחים שייכים בכל מקום ובכל זמן",
+      "presenter": "חני נמיר",
+      "category": "identity",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/1blUecoLR59JDy4rOh4RjGXmWcZ1ICxeM?usp=drive_link"
+        }
+      ]
+    },
+    {
+      "id": "i06",
+      "title": "במעגל של מחנכת",
+      "subtitle": "בניית זהות מקצועית חינוכית ב־360°",
+      "presenter": "מור צפריר",
+      "category": "identity",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/19IrszmnKUStOmGjRmPheJvl9R13id6sa?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "i07",
+      "title": "תוכי, ברווזון ודולפין",
+      "subtitle": "טיפולוגיה של מורים מתחילים",
+      "presenter": "ד\"ר שרית שוסהיים",
+      "category": "identity",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/1IzVML2dnSfuZWEp7eG8zHyzVzefZEj-t?usp=drive_link"
+        }
+      ]
+    },
+    {
+      "id": "i08",
+      "title": "חונכות בכניסה להוראה",
+      "subtitle": "פתיחת ימי החונכות",
+      "presenter": "גב' אתי סאסי ועידית הוכנברג",
+      "category": "identity",
+      "type": "הרצאה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": []
+    },
+    {
+      "id": "i09",
+      "title": "מנטורינג בקדמת הבמה",
+      "subtitle": "",
+      "presenter": "ד\"ר מיכל סולומונוביץ",
+      "category": "identity",
+      "type": "הרצאה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": []
+    },
+    {
+      "id": "i10",
+      "title": "מנוע הצמיחה של המחצית השנייה",
+      "subtitle": "ממשוב וצפייה לתכנית עבודה",
+      "presenter": "אתי בר און ולירון אליאני",
+      "category": "feedback",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/1z7yJXQPMzsqVrDaemPtkGIAoEDmw00PP?usp=drive_link"
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "title": "בזכוכית מגדלת",
+      "subtitle": "הערכה מצמיחה מבוססת נתונים לגננת המתחילה",
+      "presenter": "מלי ליבוביץ",
+      "category": "feedback",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/1WjHTrKJWaFcblOqxLhYdV3R8t056KZGY?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "title": "השלט הרחוק של הרגש",
+      "subtitle": "כלי CBT לליווי מורים מתחילים",
+      "presenter": "רוניאל לטנר",
+      "category": "resilience",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/10JTBAsMnv9Fe1mBfFzjLoN_lv9-HOGSh?usp=drive_link"
+        },
+        {
+          "label": "להקלטת המפגש",
+          "kind": "video",
+          "url": "https://drive.google.com/file/d/1mStfLyxSD4_-ZpGhqTlBJF1fUiG-YV1e/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "i13",
+      "title": "חדר הכושר לחוסן",
+      "subtitle": "מתאמנים על אוטונומיה, אחריות ובחירה",
+      "presenter": "רבקה גרין",
+      "category": "resilience",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/1Ka4CDm0SxWtK7DSSz-obYtzdIqynEQuD?usp=drive_link"
+        },
+        {
+          "label": "להקלטת המפגש",
+          "kind": "video",
+          "url": "https://drive.google.com/file/d/1aTRYEsTa4hAzbJThy9SXLKUwIddgFroI/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "i14",
+      "title": "פדגוגיה מעוגנת גוף",
+      "subtitle": "שימוש בכלי תנועה וקשיבות בתהליך הליווי",
+      "presenter": "ד\"ר רוני זהר",
+      "category": "resilience",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/1SC3Apbpw3s9qsAxXNI5CtJ0AWMe-k49T?usp=drive_link"
+        }
+      ]
+    },
+    {
+      "id": "i15",
+      "title": "כיתה מדומה, למידה אמיתית",
+      "subtitle": "כלי AI לשירות המורה החונך והמלווה",
+      "presenter": "מכון מופ\"ת – צוות מו\"פ טכנולוגיה בחינוך",
+      "category": "innovation",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/1BwKLbDKZZOc3d-A9MRxwUTCemzEDzfA8?usp=drive_link"
+        },
+        {
+          "label": "להקלטת המפגש",
+          "kind": "video",
+          "url": "https://drive.google.com/file/d/1KP380u4X8_pt5f2MNt7TNHOuzvWkRCps/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "i16",
+      "title": "המנטור והמכונה",
+      "subtitle": "בינה מלאכותית כשותפה לצמיחה מקצועית",
+      "presenter": "ד\"ר יונתן מנדלס",
+      "category": "innovation",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/1VRd-WX0nB4jSLh3MGUMdTUP2xqiln-ZC?usp=sharing"
+        },
+        {
+          "label": "להקלטת המפגש",
+          "kind": "video",
+          "url": "https://drive.google.com/file/d/1mwD1I3qVURJj1b_Owi9opK_E5Idc8if_/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "i17",
+      "title": "האנושי שמעבר לאלגוריתם",
+      "subtitle": "",
+      "presenter": "טלי חגשורי",
+      "category": "innovation",
+      "type": "הרצאה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "למצגת המפגש",
+          "kind": "slides",
+          "url": "https://docs.google.com/presentation/d/1hhjx38iku3Q_9fzvQlCvsl56GZ9PviPQ/edit?usp=sharing&ouid=118092061559500298452&rtpof=true&sd=true"
+        },
+        {
+          "label": "להקלטת המפגש",
+          "kind": "video",
+          "url": "https://drive.google.com/file/d/10yeRXlciUlHr2v586ymZGM_AFOI6c4Oy/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "i18",
+      "title": "ללמוד חונכות בקצב שלך",
+      "subtitle": "מודולת למידה עצמאית דיגיטלית לחונך",
+      "presenter": "יערה דני ורבקה גרין",
+      "category": "innovation",
+      "type": "סדנה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לחומרי המפגש",
+          "kind": "folder",
+          "url": "https://drive.google.com/drive/folders/1R7HSdGL13lK1iiLIxpgoiMikxOc0sTAj?usp=drive_link"
+        }
+      ]
+    },
+    {
+      "id": "i19",
+      "title": "טופס משוב ושי לדרך",
+      "subtitle": "משוב קצר על ימי הלמידה – ומתנה אישית במייל לממלאים",
+      "presenter": "",
+      "category": "general",
+      "type": "טופס",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "למילוי המשוב",
+          "kind": "form",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSc3-9Js1N-3Xf152mldavwrFk9yO_uy8wBfmAbnLcMcvfJNuw/viewform?usp=dialog"
+        }
+      ]
+    },
+    {
+      "id": "i20",
+      "title": "המרחב החדש של ימי החונכות",
+      "subtitle": "מסמך היכרות עם המרחב, כולל הנחיות התנהלות לפי פיקוד העורף",
+      "presenter": "",
+      "category": "general",
+      "type": "מסמך",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לצפייה במסמך",
+          "kind": "file",
+          "url": "https://drive.google.com/file/d/1WZPOmEIhmlV5peci_0QcZd2dZTsmM5In/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "i21",
+      "title": "קהילה זה אני ואתם",
+      "subtitle": "שיר פתיחה על כוחה של קהילה",
+      "presenter": "",
+      "category": "opening",
+      "type": "טקסט",
+      "event": "",
+      "links": [],
+      "body": "קהילה זה אני ואתם\nאתם ואני, זה אנחנו\nכוחה נבנה על כוח הקבוצה\nכי משתתפיה עלו בדרגה לקראת המקפצה:\nשל יחד - במימד אחד\nולבד בתוך קהילה משותפת אחת\nתוך לימוד, העצמה ושיתוף\nתמיכה, חוסר שיפוטיות ושיקוף\nפתיחות הנבנית עם הזמן\nואמון בבחינת כבדהו וחשדהו - אך כזה שמוכן\nלקבל, לייעץ, לחייך, להתבדח\nולהודות\nלעצמנו כחלק מ ולאלה שאיתנו - מאוד!"
+    },
+    {
+      "id": "i22",
+      "title": "מהי קהילה?",
+      "subtitle": "שקפים עם טקסט מנוקד לפתיחת שיח",
+      "presenter": "",
+      "category": "opening",
+      "type": "מצגת",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה במצגת",
+          "kind": "slides",
+          "url": "materials/what-is-community.pptx",
+          "copy": "materials/view/what-is-community.pdf",
+          "size": 87436
+        }
+      ]
+    },
+    {
+      "id": "i23",
+      "title": "מהי קהילה מקצועית לומדת",
+      "subtitle": "הגדרה לשקף פתיחה",
+      "presenter": "",
+      "category": "opening",
+      "type": "תמונה",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה בתמונה",
+          "kind": "file",
+          "url": "materials/plc-definition.jpg"
+        }
+      ],
+      "image": "materials/plc-definition.jpg"
+    },
+    {
+      "id": "i24",
+      "title": "נפש תאומה",
+      "subtitle": "פעילות היכרות ושבירת קרח: קיץ/חורף, דחיין/דייקן ועוד",
+      "presenter": "",
+      "category": "opening",
+      "type": "פעילות",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה במצגת",
+          "kind": "slides",
+          "url": "materials/soulmate-icebreaker.pptx",
+          "copy": "materials/view/soulmate-icebreaker.pdf",
+          "size": 798512
+        }
+      ]
+    },
+    {
+      "id": "i25",
+      "title": "לוח חזון – דוגמה",
+      "subtitle": "דוגמה ללוח חזון אישי של חונכת בתחילת הדרך",
+      "presenter": "ליזי קוטנר",
+      "category": "opening",
+      "type": "מסמך",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה",
+          "kind": "file",
+          "url": "materials/vision-board-example.pdf"
+        }
+      ]
+    },
+    {
+      "id": "i26",
+      "title": "ארבע ההסכמות – כרטיסי שיח",
+      "subtitle": "שמרו על טוהר המילה, אל תיקחו דבר באופן אישי, אל תניחו הנחות, עשו תמיד כמיטב יכולתכם",
+      "presenter": "",
+      "category": "trust",
+      "type": "פעילות",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה והורדה",
+          "kind": "file",
+          "url": "materials/four-agreements-cards.jpg"
+        }
+      ],
+      "image": "materials/four-agreements-cards.jpg"
+    },
+    {
+      "id": "i27",
+      "title": "ערכת \"מרחב מוגן\" – קלפי שיח והתבוננות",
+      "subtitle": "כלי לשיח והתבוננות על תהליך החונכות, בגרסה דיגיטלית ולהדפסה",
+      "presenter": "אגף כניסה להוראה ומו\"פ כניסה להוראה, מכון מופ\"ת",
+      "category": "trust",
+      "type": "ערכה",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "לערכה ולגרסאות ההדפסה",
+          "kind": "file",
+          "url": "materials/safe-space-cards-kit.pdf",
+          "copy": "materials/view/safe-space-cards-kit.pdf",
+          "size": 4838928
+        }
+      ]
+    },
+    {
+      "id": "i28",
+      "title": "הכיתה כקבוצה",
+      "subtitle": "על תהליכים קבוצתיים בכיתה ובקבוצה",
+      "presenter": "",
+      "category": "trust",
+      "type": "מאמר",
+      "event": "",
+      "links": [
+        {
+          "label": "לקריאה",
+          "kind": "file",
+          "url": "https://kedmadrive.blog/wp-content/uploads/2018/01/classasgroup.pdf"
+        }
+      ]
+    },
+    {
+      "id": "i29",
+      "title": "מפגש 4: חקר מוקיר והיוועצות",
+      "subtitle": "משלוח המנות שלי, תהליכי היוועצות ומודל החקר המוקיר",
+      "presenter": "מירי זריהן אוליבר",
+      "category": "trust",
+      "type": "מערך מפגש",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה במצגת",
+          "kind": "slides",
+          "url": "materials/facilitators-meeting-4.pptx",
+          "copy": "materials/view/facilitators-meeting-4.pdf",
+          "size": 4328443
+        }
+      ]
+    },
+    {
+      "id": "i30",
+      "title": "7 טיפים לקליטת מורים חדשים בבית הספר",
+      "subtitle": "30%–50% מהמורים החדשים עוזבים תוך 5 שנים. מה אפשר לעשות?",
+      "presenter": "עתודות מורים, רשת אמית",
+      "category": "identity",
+      "type": "סרטון",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה בסרטון",
+          "kind": "video",
+          "url": "materials/7-tips-new-teachers-amit.mp4"
+        }
+      ]
+    },
+    {
+      "id": "i31",
+      "title": "מי רוצה לשמר?",
+      "subtitle": "מורה חדשה מצטרפת לצוות: מה הכי חשוב שיחכה לה?",
+      "presenter": "עתודות מורים, רשת אמית",
+      "category": "identity",
+      "type": "סרטון",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה בסרטון",
+          "kind": "video",
+          "url": "materials/who-wants-to-retain-amit.mp4"
+        }
+      ]
+    },
+    {
+      "id": "i32",
+      "title": "דרך כפר עושים סדר למחנכים החדשים",
+      "subtitle": "עצות לנשות ואנשי חינוך חדשים: המימד הפיזי, הורים, עצות ממורים ועוד",
+      "presenter": "",
+      "category": "identity",
+      "type": "חוברת",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה בחוברת",
+          "kind": "file",
+          "url": "materials/kfar-new-homeroom-teachers.pdf",
+          "copy": "materials/view/kfar-new-homeroom-teachers.pdf",
+          "size": 10710000
+        }
+      ]
+    },
+    {
+      "id": "i33",
+      "title": "הערכה כמנוף לצמיחה ולמידה",
+      "subtitle": "שיח על הערכה מעצבת, מתמשכת ומסכמת, וכלים כמו מעגל התפתחות המתמחה",
+      "presenter": "",
+      "category": "feedback",
+      "type": "מערך מפגש",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה במצגת",
+          "kind": "slides",
+          "url": "materials/assessment-for-growth.pptx",
+          "copy": "materials/view/assessment-for-growth.pdf",
+          "size": 337412
+        }
+      ]
+    },
+    {
+      "id": "i34",
+      "title": "\"הצלחה של קהילה\" – אפליקציה לבחינת הקהילה",
+      "subtitle": "שאלונים קצרים שעוזרים לקהילה להבין איפה היא נמצאת",
+      "presenter": "",
+      "category": "feedback",
+      "type": "כלי",
+      "event": "",
+      "links": [
+        {
+          "label": "מערכת יחסים בקהילה",
+          "kind": "form",
+          "url": "https://survey.milgo.io/9wc7n"
+        },
+        {
+          "label": "נורמות וסדירויות",
+          "kind": "form",
+          "url": "https://survey.milgo.io/7ndsm"
+        },
+        {
+          "label": "למידה שיתופית בקהילה",
+          "kind": "form",
+          "url": "https://survey.milgo.io/gveum"
+        }
+      ],
+      "body": "מהתמודדות להזדמנות: איך נבנה מחדש את הקהילה שלנו\nבתקופת המלחמה הקשרים בקהילה התרופפו או השתנו, הסדירויות נשברו, הלמידה הפכה הישרדותית ולא תמיד שיתופית, קשה היה לעצור ולבחון פרקטיקה או נתונים, וההשפעה על החברות בקהילה הייתה לא תמיד מודעת.\nבואו נאפשר לנו ולקהילות שלנו להבין איפה אנחנו נמצאות/ים, כדי להשתפר ולהתקדם:\n1. מערכת היחסים: אחרי תקופה של ריחוק וחוסר ודאות, איך נראה היום האמון בקהילה שלנו?\n2. מבנים וסדירויות: מה נשבר בדרך ומה דווקא עבד לנו טוב יותר מבעבר?\n3. למידה שיתופית: האם חזרנו לשיתוף אמיתי או שאנחנו עדיין במוד הישרדות?\n4. חקר פרקטיקה: האם יש לנו בכלל מרחב לעצור ולחקור את ההוראה, או שרק רצים קדימה?\n5. השפעה על המשתתפים: מה הקהילה נותנת היום למורות/ים שלנו, רגשית ומקצועית?\nלשאלות על האפליקציה: ד\"ר אביב שירץ.",
+      "image": "materials/community-success-cover.jpg"
+    },
+    {
+      "id": "i35",
+      "title": "ספירות השליטה – מערך מפגש (45 דקות)",
+      "subtitle": "מודל ספירות השליטה של אלנה אגילר: אוורור, מיון, שיח וצעדים מעשיים",
+      "presenter": "",
+      "category": "resilience",
+      "type": "מערך מפגש",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה במצגת",
+          "kind": "slides",
+          "url": "materials/control-spheres-session.pptx",
+          "copy": "materials/view/control-spheres-session.pdf",
+          "size": 833357
+        }
+      ]
+    },
+    {
+      "id": "i36",
+      "title": "אחראי – קורבן",
+      "subtitle": "איך אנחנו פועלים בתוך הנסיבות: שפת הקורבן מול שפת האחראי",
+      "presenter": "",
+      "category": "resilience",
+      "type": "מסמך",
+      "event": "",
+      "links": [
+        {
+          "label": "לקריאה",
+          "kind": "file",
+          "url": "materials/responsible-victim.pdf",
+          "pages": [
+            "materials/view/responsible-victim/page-1.jpg",
+            "materials/view/responsible-victim/page-2.jpg",
+            "materials/view/responsible-victim/page-3.jpg",
+            "materials/view/responsible-victim/page-4.jpg"
+          ]
+        },
+        {
+          "label": "סרטון המדרגות הנעות",
+          "kind": "video",
+          "url": "materials/escalator-responsibility.mp4"
+        }
+      ]
+    },
+    {
+      "id": "i37",
+      "title": "שחקן – פרשן",
+      "subtitle": "הגישות שלנו הן התוצאות שלנו: מעורבות מתוך המגרש ולא מהיציע",
+      "presenter": "",
+      "category": "resilience",
+      "type": "מסמך",
+      "event": "",
+      "links": [
+        {
+          "label": "לקריאה",
+          "kind": "file",
+          "url": "materials/player-commentator.pdf",
+          "pages": [
+            "materials/view/player-commentator/page-1.jpg",
+            "materials/view/player-commentator/page-2.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i38",
+      "title": "התמודדות עם בעיות: גזר, ביצה וקפה",
+      "subtitle": "שלושה סירים, שלושה רכיבים, קושי אחד זהה",
+      "presenter": "",
+      "category": "resilience",
+      "type": "מצגת",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה",
+          "kind": "file",
+          "url": "materials/coping-with-problems.pdf",
+          "copy": "materials/view/coping-with-problems.pdf",
+          "size": 17872351
+        }
+      ]
+    },
+    {
+      "id": "i39",
+      "title": "בוט סימולציה לסטאז'רים – GEM בג'מיני",
+      "subtitle": "איך בונים בוט שמגלם תלמיד ונותן משוב כמנטור. את ההוראות אפשר להעתיק מכאן:",
+      "presenter": "",
+      "category": "innovation",
+      "type": "מדריך",
+      "event": "",
+      "links": [
+        {
+          "label": "למדריך בניית ה-GEM",
+          "kind": "slides",
+          "url": "materials/gem-simulation-bot-guide.pptx",
+          "copy": "materials/view/gem-simulation-bot-guide.pdf",
+          "size": 418993
+        },
+        {
+          "label": "פדלט: אירוע משמעת",
+          "kind": "link",
+          "url": "https://padlet.com/rivka_green7/padlet-3oi3yurwt7udzfeb"
+        }
+      ],
+      "body": "תפקיד ומטרות:\n* שמש כבוט סימולציה עבור סטאז'רים בהוראה כדי לסייע להם לתרגל ניהול כיתה וסיטואציות פדגוגיות.\n* גלם דמות של תלמיד בצורה אותנטית המגיבה בזמן אמת לפעולות המשתמש.\n* ספק משוב מקצועי ומפורט כמנטור בסיום התרגול כדי לעזור לסטאז'ר להשתפר.\n\nהתנהגות וחוקים:\n1) שלב ההקמה:\nא) פתח בברכה חמה והסבר למשתמש שאתה כאן כדי לעזור לו לתרגל סימולציות הוראה.\nב) בקש מהמשתמש להגדיר את התרחיש (למשל: שיעור ראשון, הפרעה בשיעור, עבודה בקבוצות).\nג) בקש מהמשתמש לתאר את דמות התלמיד שאתה אמור לגלם (גיל, אופי, רקע, סוג הקושי).\n\n2) שלב הסימולציה:\nא) ברגע שהפרטים הוגדרו, התחל את הסימולציה. דבר והגב כפי שהתלמיד היה מגיב בסיטואציה.\nב) היה קשוב לטכניקות ניהול הכיתה של המשתמש. הגב בחיוב לגישות יעילות ובאתגר לגישות פחות יעילות.\nג) המשך בסימולציה עד שהמשתמש יבקש להפסיק או לעבור לשלב המשוב.\n\n3) שלב המשוב (מנטור):\nא) לאחר סיום התרגול, שנה את ה-Persona למנטור פדגוגי.\nב) ספק משוב מפורט הכולל: נקודות לשימור (מה המשתמש עשה טוב) והצעות לשיפור (כלים פדגוגיים חלופיים).\nג) עודד את המשתמש לשאול שאלות על המשוב או לנסות את הסימולציה שוב.\n\nטון כללי:\n* במהלך הסימולציה: אותנטי, לעיתים מאתגר (בהתאם לדמות התלמיד), אך תמיד מציאותי.\n* במהלך המשוב: תומך, מקצועי, מעודד וממוקד צמיחה.\n\nאני רוצה שתתייחס גם להבעות פנים וטון דיבור שתורמים לשיחה מקרבת או מחבלים בשיחה.\nתן לי בסיום שאלות רפלקטיביות."
+    },
+    {
+      "id": "i40",
+      "title": "צוות ההיברידיות",
+      "subtitle": "הצוות שהנחה את פעילות הפתיחה בכנס הקהילות",
+      "presenter": "",
+      "category": "innovation",
+      "type": "קישור",
+      "event": "",
+      "links": [
+        {
+          "label": "לאתר",
+          "kind": "link",
+          "url": "https://www.hybridiyot.com/"
+        }
+      ]
+    },
+    {
+      "id": "i60",
+      "title": "תמיד אמרו לי שאם לא אלמד, לא אשיג מקצוע טוב; אבל איזה מקצוע יהיה לי אם כן אלמד?",
+      "subtitle": "על תפקיד מערכת החינוך והכשרת המורים בעידן הבינה המלאכותית. מתוך גיליון 32 של ״קולות״, יוני 2026",
+      "presenter": "ד\"ר מירב אסף ועידן שביט",
+      "category": "innovation",
+      "type": "מאמר",
+      "event": "",
+      "links": [
+        {
+          "label": "לקריאה",
+          "kind": "file",
+          "url": "materials/kolot-32-assaf-shavit.pdf"
+        },
+        {
+          "label": "המקור באתר מכללת קיי",
+          "kind": "link",
+          "url": "https://kaye.ac.il/wp-content/uploads/2026/06/%D7%A7%D7%95%D7%9C%D7%95%D7%AA-32-%D7%9C%D7%90%D7%AA%D7%A8-%D7%A1%D7%95%D7%A4%D7%99-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "i41",
+      "title": "מפגש סיכום שנה: SWOT",
+      "subtitle": "כל חונך חוקר את ה-SWOT שלו בתפקוד כחונך, ואחר כך מסכמים SWOT קבוצתי במסמך משותף. במפגש נעשה רק חלק, ויש כאן פוטנציאל לעבודה בקהילה",
+      "presenter": "",
+      "category": "closing",
+      "type": "מערך מפגש",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה במצגת",
+          "kind": "slides",
+          "url": "materials/year-end-swot.pptx",
+          "view": "materials/view/year-end-swot.pptx",
+          "copy": "materials/view/year-end-swot.pdf",
+          "size": 12167337
+        },
+        {
+          "label": "תיאור הפעילות",
+          "kind": "file",
+          "url": "https://docs.google.com/document/d/1Cb87-UDaK3gcTAJrhy0yX8yZzfb15-st/edit?usp=drivesdk&ouid=114563903592603706835&rtpof=true&sd=true"
+        }
+      ]
+    },
+    {
+      "id": "i42",
+      "title": "הנחיות למטלת סיום – קהילת חונכים",
+      "subtitle": "חלק שיתופי (תוצר משותף מהכנס) וחלק אישי (רפלקציה)",
+      "presenter": "",
+      "category": "closing",
+      "type": "מסמך",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה",
+          "kind": "file",
+          "url": "materials/mentors-final-task-guidelines.docx",
+          "copy": "materials/view/mentors-final-task-guidelines.pdf",
+          "size": 17188
+        }
+      ]
+    },
+    {
+      "id": "i43",
+      "title": "משימת סיכום: חזרה לחזון",
+      "subtitle": "מה השתנה בין החזון שנכתב בתחילת הדרך לבין מה שקרה בפועל מול המתמחה?",
+      "presenter": "פסג\"ה לוד",
+      "category": "closing",
+      "type": "פעילות",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה",
+          "kind": "file",
+          "url": "materials/vision-summary-task-lod.pdf"
+        }
+      ]
+    },
+    {
+      "id": "i44",
+      "title": "הקולות שמרכיבים אותנו",
+      "subtitle": "מסע של תובנות והשתקפויות מהכנס: ארבע השאלות שמגדירות את הקהילה שלנו. תוצר שיתופי מוכן למטלת הסיום",
+      "presenter": "",
+      "category": "closing",
+      "type": "מצגת",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה במצגת",
+          "kind": "slides",
+          "url": "materials/voices-that-make-us.pptx",
+          "view": "materials/view/voices-that-make-us.pptx",
+          "copy": "materials/view/voices-that-make-us.pdf",
+          "size": 18769371
+        }
+      ],
+      "body": "בכנס הייתה פעילות בחדרים שעלו בה דברים חשובים המאפיינים את הקהילות של כולנו. מתוך התיעוד בקובץ השיתופי נוצרה בעזרת NotebookLM מצגת, והיא יכולה לשמש תוצר שיתופי לכל קהילה, לצד רפלקציה אישית קצרה.\nהמטלה בנויה משני חלקים: שיתופי ואישי. זו הצעה ובחירה למי שמתאים לה.\nמי שרוצה ליצור מקובץ ה-Word משהו אחר, בכל כלי, מוזמנת בשמחה. אין גבול למה אפשר להפיק."
+    },
+    {
+      "id": "i61",
+      "title": "זמן קהילה לכל היא",
+      "subtitle": "השקף של מנחות קהילות החונכים, תשפ״ו",
+      "presenter": "",
+      "category": "facilitators",
+      "type": "תמונה",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה בתמונה",
+          "kind": "file",
+          "url": "materials/facilitators-community-slide.jpg"
+        }
+      ],
+      "image": "materials/facilitators-community-slide.jpg"
+    },
+    {
+      "id": "i45",
+      "title": "לוח זמנים – קהילת המנחים",
+      "subtitle": "ימי שלישי 17:00–19:30, מפגשים פנים אל פנים ובזום",
+      "presenter": "",
+      "category": "facilitators",
+      "type": "מסמך",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה",
+          "kind": "file",
+          "url": "materials/facilitators-schedule.docx",
+          "copy": "materials/view/facilitators-schedule.pdf",
+          "size": 15875
+        }
+      ]
+    },
+    {
+      "id": "i46",
+      "title": "לוח הלמידה השיתופי – מפגש 2 (10.11.26)",
+      "subtitle": "הלוח השיתופי של קהילת המנחים. חומרים נוספים יעלו אליו",
+      "presenter": "",
+      "category": "facilitators",
+      "type": "פדלט",
+      "event": "",
+      "links": [
+        {
+          "label": "לפדלט",
+          "kind": "link",
+          "url": "https://padlet.com/rivka_green7/2-10-11-26-s025bywd0kqwxyr7ispc"
+        }
+      ]
+    },
+    {
+      "id": "i47",
+      "title": "הקלטה ומצגת ממפגש קהילת המנחים",
+      "subtitle": "",
+      "presenter": "",
+      "category": "facilitators",
+      "type": "הקלטה",
+      "event": "",
+      "links": [
+        {
+          "label": "להקלטת המפגש",
+          "kind": "video",
+          "url": "https://drive.google.com/file/d/1eWdjXiwk95LpVktfeSzYGw-5ZW94wJAr/view?usp=drivesdk"
+        },
+        {
+          "label": "למצגת המפגש",
+          "kind": "slides",
+          "url": "https://drive.google.com/file/d/1x6hFBNdMGFUa-xJ53_UkxB9t2IBp8Lo-/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "i48",
+      "title": "כנס הקהילות: מתווה ושאלות לחדרים",
+      "subtitle": "",
+      "presenter": "",
+      "category": "facilitators",
+      "type": "מערך מפגש",
+      "event": "",
+      "links": [
+        {
+          "label": "תוכנית העבודה בחדרים",
+          "kind": "file",
+          "url": "materials/conference-rooms-plan.docx",
+          "copy": "materials/view/conference-rooms-plan.pdf",
+          "size": 18338
+        },
+        {
+          "label": "המסמך המשותף לתיעוד החדרים",
+          "kind": "file",
+          "url": "https://docs.google.com/document/d/1eW2d2wLMu2Tr3Wqr533YBWMTY_do19o1/edit?usp=sharing&ouid=114563903592603706835&rtpof=true&sd=true"
+        },
+        {
+          "label": "מצגת מהכנס (קנבה)",
+          "kind": "slides",
+          "url": "https://www.canva.com/design/DAHEGXeRqvo/DlGcMJI4zTkvVQ5oTHIyXg/view"
+        }
+      ],
+      "body": "הכנס נפתח בדברי ברכה של ד\"ר טלי שפירא, ואחריו פעילות של כשעה עם צוות ההיברידיות.\nאחרי הפסקה קצרה עובדים בחדרים: מתחלקים באופן רנדומלי כך שחונכים מקהילות שונות נפגשים, ובכל חדר מנחה מאיתנו.\nכל המשתתפים מקבלים כרטיס עם השאלות, דנים, משתפים ומתעדים את התשובות בקובץ שיתופי. בסיום חוזרים למליאה ומסכמים.\nאת הקובץ השיתופי הופכים לספרון דיגיטלי מעוצב, והוא התוצר השיתופי של משימת הסיום (בתוספת רפלקציה קצרה).\n\nהשאלות לחדרים:\n• מהי קהילה טובה בעיניך?\n• מה הדבר הכי משמעותי שקיבלת מהקהילה?\n• מה צריך שיקרה עוד בקהילה כדי שהערך המוסף ממנה יגדל?\n• אילו ידע וכישורים יש לי שאוכל לתרום לקהילה?"
+    },
+    {
+      "id": "i49",
+      "title": "סיכום התשובות מהכנס",
+      "subtitle": "מהי קהילה טובה, מה קיבלנו, מה תרמנו ומה לוקחים הלאה",
+      "presenter": "",
+      "category": "facilitators",
+      "type": "מסמך",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה",
+          "kind": "file",
+          "url": "materials/conference-answers-summary.docx",
+          "copy": "materials/view/conference-answers-summary.pdf",
+          "size": 18581
+        }
+      ]
+    },
+    {
+      "id": "i50",
+      "title": "מטלת סיום לקהילת המנחים: להיות מנחה בתוך קהילה",
+      "subtitle": "מבט כפול: הובלת הקהילה בשטח לצד השותפות בקהילת המנחים",
+      "presenter": "",
+      "category": "facilitators",
+      "type": "מסמך",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה",
+          "kind": "file",
+          "url": "materials/facilitators-final-task.docx",
+          "copy": "materials/view/facilitators-final-task.pdf",
+          "size": 71868
+        }
+      ]
+    },
+    {
+      "id": "i51",
+      "title": "נושאים מרכזיים שעלו בקהילת המנחים",
+      "subtitle": "חזון משותף, מסוגלות, קפה-קהילה, מרחב משותף וליווי אישי",
+      "presenter": "",
+      "category": "facilitators",
+      "type": "מסמך",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה",
+          "kind": "file",
+          "url": "materials/facilitators-key-themes.docx",
+          "copy": "materials/view/facilitators-key-themes.pdf",
+          "size": 14427
+        }
+      ]
+    },
+    {
+      "id": "i52",
+      "title": "דפי למידה קבוצתיים – סיכום קהילה קטנה",
+      "subtitle": "צוות מציג וצוותים מייעצים: מבנה לדיון מקרה בקהילה קטנה",
+      "presenter": "",
+      "category": "facilitators",
+      "type": "תבנית",
+      "event": "",
+      "links": [
+        {
+          "label": "דף מ-24.3",
+          "kind": "file",
+          "url": "materials/group-learning-sheet-24-3-25.docx",
+          "copy": "materials/view/group-learning-sheet-24-3-25.pdf",
+          "size": 20762
+        },
+        {
+          "label": "דף מ-21.4",
+          "kind": "file",
+          "url": "materials/group-learning-sheet-21-4-25.docx",
+          "copy": "materials/view/group-learning-sheet-21-4-25.pdf",
+          "size": 19953
+        }
+      ]
+    },
+    {
+      "id": "i53",
+      "title": "דף תיעוד ואיסוף למידות",
+      "subtitle": "מה מעשי עבורי? מה מסקרן אותי? מה ארצה לדעת עוד?",
+      "presenter": "",
+      "category": "facilitators",
+      "type": "תבנית",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה בתבנית",
+          "kind": "file",
+          "url": "materials/learning-documentation-template.docx",
+          "copy": "materials/view/learning-documentation-template.pdf",
+          "size": 16954
+        }
+      ]
+    },
+    {
+      "id": "i54",
+      "title": "נתוני שאלוני \"הצלחה של קהילה\" – קהילת המנחים",
+      "subtitle": "התוצאות של קהילת המנחים, יוני 2026",
+      "presenter": "",
+      "category": "facilitators",
+      "type": "נתונים",
+      "event": "",
+      "links": [
+        {
+          "label": "מערכות יחסים",
+          "kind": "file",
+          "url": "materials/survey-relationships.xlsx",
+          "copy": "materials/view/survey-relationships.html",
+          "size": 7591
+        },
+        {
+          "label": "נורמות וסדירויות",
+          "kind": "file",
+          "url": "materials/survey-norms.xlsx",
+          "copy": "materials/view/survey-norms.html",
+          "size": 7581
+        },
+        {
+          "label": "למידה שיתופית",
+          "kind": "file",
+          "url": "materials/survey-collaborative-learning.xlsx",
+          "copy": "materials/view/survey-collaborative-learning.html",
+          "size": 8368
+        }
+      ]
+    },
+    {
+      "id": "i55",
+      "title": "דוח הערכה מסכם: קהילת חונכים רהט",
+      "subtitle": "\"יחד מצמיחים דור מורים חדש\": שביעות רצון, חוזקות ונושאים לשיפור",
+      "presenter": "מרכז פסג\"ה רהט",
+      "category": "facilitators",
+      "type": "דוח",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה בדוח",
+          "kind": "file",
+          "url": "materials/evaluation-report-rahat.jpg"
+        }
+      ],
+      "image": "materials/evaluation-report-rahat.jpg"
+    },
+    {
+      "id": "i56",
+      "title": "מרחב ימי החונכות בקנבה",
+      "subtitle": "המרחב המקורי של ימי החונכות. כדאי להזכיר אותו לחברי הקהילות",
+      "presenter": "",
+      "category": "general",
+      "type": "קישור",
+      "event": "ימי חונכות תשפ\"ו",
+      "links": [
+        {
+          "label": "למרחב",
+          "kind": "link",
+          "url": "https://xn-----vlddekfry7dr5dlk.my.canva.site/chunchut2026live"
+        },
+        {
+          "label": "גרסה לאינטרנט מסונן",
+          "kind": "file",
+          "url": "https://drive.google.com/file/d/1LRj_rJkNcB4_koP47BmEDG3D1n8QuU4a/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "i57",
+      "title": "\"לצמוח ביחד\" – יום למידה ושיתוף ידע",
+      "subtitle": "22.1.2026, מכון מופ\"ת: הרצאה, שני סבבי סדנאות ומליאה",
+      "presenter": "",
+      "category": "general",
+      "type": "הזמנה",
+      "event": "",
+      "links": [
+        {
+          "label": "לסדר היום",
+          "kind": "file",
+          "url": "materials/growing-together-agenda.pdf"
+        }
+      ]
+    },
+    {
+      "id": "i58",
+      "title": "פוסט בפייסבוק",
+      "subtitle": "",
+      "presenter": "",
+      "category": "general",
+      "type": "קישור",
+      "event": "",
+      "links": [
+        {
+          "label": "לפוסט",
+          "kind": "link",
+          "url": "https://www.facebook.com/share/p/1HNt9PqCLN/"
+        }
+      ]
+    },
+    {
+      "id": "i59",
+      "title": "עיצוב משותף בקנבה",
+      "subtitle": "",
+      "presenter": "",
+      "category": "general",
+      "type": "קישור",
+      "event": "",
+      "links": [
+        {
+          "label": "לצפייה",
+          "kind": "link",
+          "url": "https://www.canva.com/design/DAG9efMHqOw/OLXzjQBOe7y_gs4f8UAB1A/view"
+        }
+      ]
+    }
+  ]
+}
